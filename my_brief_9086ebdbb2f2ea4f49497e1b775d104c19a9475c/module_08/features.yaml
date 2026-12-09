@@ -1,0 +1,37 @@
+- so_that: >-
+    Post the exact course, stuck statistics exercise, and evening deadline so
+    that she stops losing hours to random videos and quiet forums.
+  as_a: Full-time UWM commuter student taking statistics while working part-time
+  headline: Quick Request Form
+  i_want: >-
+    A quick help-request form with course number, topic, and tonight's time
+    window
+  value_why: intake form captures student needs to enable matching
+  business_value: 60
+  tech_note: >-
+    comment: Simple form bound to a Request class with time validation.; advice:
+    Use dropdowns for course numbers to ensure clean match keys.
+- so_that: >-
+    Find a classmate who passed that exact course last term and is free tonight
+    so that she gets unstuck before midnight instead of waiting days for office
+    hours.
+  as_a: Full-time UWM commuter student taking statistics while working part-time
+  headline: AI Buddy Matching
+  i_want: 🤖 AI buddy matching by exact course, topic, and same-evening availability
+  value_why: core matching delivers speed and qualified course help
+  business_value: 95
+  tech_note: >-
+    risk: AI might match unavailable students or hallucinate profile skills.;
+    advice: Use a page agent strictly querying verified peer records.
+- so_that: >-
+    Confirm a focused 30-minute session with a real person who knows the
+    material so that she finishes her assignment with time left to sleep before
+    work.
+  as_a: Full-time UWM commuter student taking statistics while working part-time
+  headline: Peer Confirmation
+  i_want: 👤 Peer review and one-tap accept or decline for the matched study buddy
+  value_why: mutual confirmation guarantees the session actually happens
+  business_value: 80
+  tech_note: >-
+    comment: Card view running accept or decline verbs on matches.; suggestion:
+    Auto-close the request once accepted to prevent double bookings.
